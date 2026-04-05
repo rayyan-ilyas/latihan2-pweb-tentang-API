@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qur'an Web - Al-Quran Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Qur'an Web</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-item active" data-nav="dashboard">
+          <span class="icon">🏠</span>
+          <span>Dashboard</span>
+        </div>
+        <div class="nav-item" data-nav="surat">
+          <span class="icon">📖</span>
+          <span>Surat</span>
+        </div>
+      </nav>
+      <div class="surat-list" id="suratList"></div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="dashboard" id="dashboard">
+        <h1>Dashboard</h1>
+        <p>Selamat datang di Qur'an Web. Pilih surah dari sidebar untuk membaca Al-Quran.</p>
+      </div>
+      <div class="surah-detail" id="surahDetail" style="display: none;">
+        <button class="back-button" id="backButton">← Kembali</button>
+        <div id="surahContent"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
